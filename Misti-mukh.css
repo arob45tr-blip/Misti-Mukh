@@ -1,0 +1,161 @@
+*{ margin: 0;
+    padding: 0;
+}
+
+
+body{
+    max-width: 1280px;
+    background-color: #FFF8F5;
+
+  
+  font-family: "Hind Siliguri", sans-serif;
+  /* font-weight: 300; */
+  font-style: normal;
+}
+
+ /* share width */
+/* width 1100  */
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* button repet korar jonno  */
+.btn{
+    background-color:#FD6E0A ;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 22px;
+    color: white;
+   
+}
+
+/* color use class  */
+
+.orange{
+
+    color: #FD6E0A;
+
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid black; */
+    align-items: center;
+    border-bottom: 1px solid #daac8c;
+    padding: 18px 0 ;
+
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.fa-mug-hot {
+    color: #FD6E0A;
+
+    font-size: 30px;
+}
+
+.menu{
+    display: flex;
+    gap: 18px;
+     align-items: center;
+     
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+       
+}
+
+
+/* head banner */
+
+.banner{ display: flex;
+   padding-top: 70px;
+   
+
+}
+
+.banner-contain{
+    width: 50%;
+
+}
+
+.banner-hero{
+    width: 50%;
+
+}
+
+.banner-contain small{
+    font-size: 18px;
+    line-height: 29 0;
+    font-weight: bold;
+ 
+}
+
+.banner-contain h2 {
+    font-size: 51px;
+    line-height: 62.5 0 ;
+}
+
+.banner-contain p {
+    font-size: 17px;
+    line-height: 31 0;
+    color: #666666;
+    margin-bottom: 11px;
+}
+
+/* out line button use */
+
+.outline-btn {
+
+   background-color: white;
+    border: 2px solid #FD6E0A;
+    border-radius: 6px;
+    padding: 8px 25px;
+    color: #FD6E0A;
+    font-size: 16px;
+}
+
+.bannar-button{
+     padding-top: 17px;
+     gap: 16px;
+     letter-spacing: 16px;
+}
+
+.head-container{
+   background: url(.//images/mistimukh-vertical.png) ,url(.//images/header_bg.png);
+   /* box-sizing: border-box; */
+   background-position: left center , right bottom ;
+   background-repeat: no-repeat;
+   /* display: flex; */
+   background-size: 100px, 810px;
+   min-height: 100;
+   gap: 40px;
+   border-bottom: 1px solid #d1b9a7;
+
+  
+}
+
+.banner-hero{
+
+    background-size: 485px , 485px;
+    align-items: center;
+}
+
+
+
+/* main body  */
+
