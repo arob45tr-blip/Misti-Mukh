@@ -193,7 +193,19 @@ body{
 .main-banner{
     display: flex;
     gap: 50px;
+    align-items: column;
     
+}
+
+.icons-copy{
+    width: 48px;
+    height: 48px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
 }
 
 
@@ -204,8 +216,12 @@ body{
     color: #FD6E0A;
     font-size: 16px;
     width: 351px;
-    height: 87px;
+    /* height: 87px; */
     margin-bottom: 16px;
+    justify-content: center;
+    display: flex;
+    align-items: column;
+    
 
 }
 
@@ -224,6 +240,183 @@ body{
    line-height: 30PX;
     color: #666666;
     margin-bottom: 13px;
+    display: flex;
 }
 
 
+
+/* card add uxs */
+
+
+.card-head p{
+     font-size: 16px;
+    /* line-height: 25; */
+    font-weight: bold;
+   text-align: center;
+   margin-bottom: 7px;
+  
+
+}
+
+.card-head h1{
+    
+     font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom:10px ;
+    margin-bottom: 30px;
+}
+
+
+/* card logo content */
+.card-banners{
+/* 
+     width: 253px; */
+    height: 400px;
+    background-color: white;
+    padding: 20px 28px;
+    margin-left: 29px;
+   border-radius: 8px;
+    background-size: 77px 84px; 
+    border: 1px solid #FFE5D9 ;
+    margin-bottom: 59px;
+} 
+
+.card-content h2 {
+    margin-top: 20px;
+
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 32 ,0;
+    text-align: center;
+    margin-bottom: 3px;
+  
+}
+
+.card-content p{
+     font-size: 14.8px;
+   color: #666666;
+    line-height: 32 ,0;
+    text-align: center;
+    margin-bottom: 16px;
+
+}
+
+.card-content h3{
+
+    font-size: 14.9px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+
+
+}
+
+.card-content button{
+    
+   background-color: white;
+    border: 2px solid #FD6E0A;
+    border-radius: 6px;
+    padding: 8px 25px;
+    color: #FD6E0A;
+    font-size: 16px;
+   width: 100%;
+   
+}
+
+.card-product{
+    display: flex;
+}
+
+/* spacial menu card... */
+
+.special-content p {
+
+    font-size: 16px;
+    /* line-height: 25; */
+    font-weight: bold;
+   text-align: center;
+   margin-bottom: 7px;
+
+}
+
+.special-content h1 {
+     font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom:10px ;
+    margin-bottom: 30px;
+
+}
+
+/* 
+box content special */
+
+.spacial-imgs{
+    max-width: 344px;
+    border: 1px solid #FFE5D9;
+    border-bottom: none;
+}
+
+.spacial-imgs img{
+    background-position: center;
+    background-image: center;
+}
+
+
+.btn-sin {
+    display: flex;
+    justify-content: end;
+    padding: 30px;
+    
+}
+
+.spacial-menucard{
+
+    max-width: 344px;
+    border: 1px solid #FFE5D9;
+    background-color: white;
+    box-sizing: border-box;
+    padding: 24px;
+   
+
+}
+
+.spacial-menucard h2{ 
+    font-size: 21px;
+    line-height: 34 ,0;
+    margin-bottom: 7px;
+
+
+}
+
+.spacial-menucard p{
+
+    font-size: 15.2 px;
+    line-height: 24.2 ,0;
+    color: #666666;
+    margin-bottom: 8px;
+}
+
+.spacial-menucard ul li {
+    font-size: 14.2px;
+    padding-top: 3.5px;
+    line-height: 23,0;
+    color: #374151;
+    list-style: none;
+}
+
+.hero-special  {
+  
+    
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding-top: 19px;
+
+}
+
+.hero-special small {
+    font-size: 18px;
+    width: 50%;
+}
